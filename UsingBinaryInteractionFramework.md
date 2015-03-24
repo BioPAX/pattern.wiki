@@ -99,7 +99,7 @@ OldFormatWriter.write(binaryInts, new FileOutputStream("/path/to/output.sif"));
 
 When users do not want to include ubiquitous small molecules in the binary interaction patterns, they can prepare a [Blacklist](https://github.com/BioPAX/pattern/blob/master/src/main/java/org/biopax/paxtools/pattern/util/Blacklist.java), and pass it to [SIFSearcher](http://code.google.com/p/biopax-pattern/source/browse/src/main/java/org/biopax/paxtools/pattern/miner/SIFSearcher.java#148). A `Blacklist` keeps record of IDs of ubiquitous small molecules along with their ubiquity score and context. The context can be input, output, or both. `Blacklist` can write itself to a file, and can load from a text file.
 
-A sample blacklist that was prepared for [Pathway Commons](http://www.pathwaycommons.org) data is [here](https://github.com/BioPAX/pattern/blob/master/src/main/java/org/biopax/paxtools/pattern/blacklist.txt).
+A sample blacklist (that was generated for one of Pathway Commons 2 BioPAX models) is [here](https://github.com/BioPAX/pattern/blob/master/src/test/resources/org/biopax/paxtools/pattern/blacklist.txt).
 
 The blacklist file contains 3 columns.
   * Column 1: URI of the blacklisted SmallMoleculeReference
