@@ -76,7 +76,7 @@ searcher.searchSIF(model, new FileOutputStream("/path/to/output.sif"), new SIFTo
 
 As an alternative to implementing a new SIFToText class, users can use a [CustomFormat](https://github.com/BioPAX/pattern/blob/master/src/main/java/org/biopax/paxtools/pattern/miner/CustomFormat.java) object. This class generates a tab-delimited multi-column output, where the 4th and later column values can be customized. First 3 columns are not customized with this class and they are always source ID, interaction type, and target ID.
 
-Below code generates a SIF output that contains 8 columns. The parameter strings passed to CustomFormat class indicates the types of the customized columns. These can either be [pre-defined types](https://github.com/BioPAX/pattern/blob/master/src/main/java/org/biopax/paxtools/pattern/miner/OutputColumn.java#109) (valid values are the first 4 parameters below), or a path string (such like the 5th parameter).
+Below code generates a SIF output that contains 8 columns. The parameter strings passed to CustomFormat class indicates the types of the customized columns. These can either be [pre-defined types](https://github.com/BioPAX/pattern/blob/master/src/main/java/org/biopax/paxtools/pattern/miner/OutputColumn.java#L121) (valid values are the first 4 parameters below), or a path string (such like the 5th parameter).
 
 ```
 SIFSearcher searcher = new SIFSearcher(SIFEnum.values());
